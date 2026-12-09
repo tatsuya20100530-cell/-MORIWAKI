@@ -1,5 +1,5 @@
 MORIWAKI Instagram 日次チェック
-2026-12-09 14:45:20
+2026-12-09 15:03:55
 
 取得成功：12 / 20
 比較基準：2026-12-08
@@ -20,7 +20,7 @@ MORIWAKI Instagram 日次チェック
 藤が尾店       moriwaki     mokoko_0227                      42           +0        557             +0 🔴
 藤が尾店       nishiguchi   yudai_nishiguchi                 60           +0        349             +0 🔴
 藤が尾店       masaoka      eri_msok                        126           +0        242             +0 🔴
-藤が尾店       nagashima    n_itta_22                        51           +0         99             +0 🟡
+藤が尾店       nagashima    n_itta_22                        52           +1         99             +0 🟢
 河内磐船店      taira        ta.i.ra0417_iwafune              20           +0         60             +0 🔴
 河内磐船店      oka          yu_chan1992                       -         算出不可          -           算出不可 ⚪
 河内磐船店      yamade       iwafune_yamadeayumi              21           +0        119             +0 🔴

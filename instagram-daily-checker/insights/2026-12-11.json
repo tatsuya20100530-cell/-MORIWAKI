@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-11",
+  "checked_at": "2026-12-11 19:39:11",
+  "account": "myojin_moriwaki",
+  "result": "success",
+  "media_error": null,
+  "media_count": 10,
+  "available_metrics": [
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "media": [
+    {
+      "id": "17919741822498428",
+      "caption": "ロングヘアの朝支度を、もっとラクに🌿 顔まわりレイヤー×ニュアンスパーマ  「髪は伸ばしたいけど、毎朝のセットが大変」 「ロングでも、ふんわり軽やかに見せたい」 「結んだときの顔まわりも、かわいくしたい」  そんな方におすすめの、 顔まわりレイヤーとパーマの組み合わせ✂️  顔を包み込むような毛流れに、 デジパでやわら",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-08T11:30:01+0000",
+      "permalink": "https://www.instagram.com/p/Dgr5pKUE3xW/",
+      "like_count": 3,
+      "comments_count": 1,
+      "metrics": {
+        "views": 102,
+        "reach": 47,
+        "total_interactions": 4,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "17868001731692099",
+      "caption": "朝5分で、ふんわり華やかに🌿 パーマ×バタフライレイヤー  「ロングヘアは好きだけど、毎朝のセットが大変」 「髪を下ろすと、なんだか重たく見える」 「顔まわりにやわらかい動きがほしい」  そんな方におすすめなのが、 バタフライレイヤーとパーマの組み合わせ✂️  顔まわりを包み込むようなレイヤーに、 デジパでやわらかな毛",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-08T09:00:02+0000",
+      "permalink": "https://www.instagram.com/p/Dgroec2E6Bd/",
+      "like_count": 5,
+      "comments_count": 1,
+      "metrics": {
+        "views": 107,
+        "reach": 50,
+        "total_interactions": 7,
+        "saved": 1,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "17957107773344311",
+      "caption": "乾かし方、大事です。  #ある女性の物語  #あるある",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "timestamp": "2026-12-08T08:00:05+0000",
+      "permalink": "https://www.instagram.com/reel/DgrhpGZTU24/",
+      "like_count": 2,
+      "comments_count": 1,
+      "metrics": {
+        "views": 159,
+        "reach": 135,
+        "total_interactions": 3,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18121558963999838",
+      "caption": "朝の準備をラクにして、 自分の時間を少し増やしませんか？🌿  ふんわり動く レイヤーミディアム×ニュアンスパーマ✂️  「髪を下ろしたいけど、セットする時間がない」 「いつも同じ髪型で、少し雰囲気を変えたい」 「伸ばしかけの髪をおしゃれに楽しみたい」  そんな方におすすめなのが、 レイヤーカットとパーマの組み合わせ☺️",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-06T11:00:02+0000",
+      "permalink": "https://www.instagram.com/p/DgmsqI0E1gp/",
+      "like_count": 5,
+      "comments_count": 1,
+      "metrics": {
+        "views": 108,
+        "reach": 91,
+        "total_interactions": 9,
+        "saved": 3,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18430745383155902",
+      "caption": "朝5分で、ふんわり決まる🌿 パーマ×レイヤーミディアム  「朝は自分の髪に時間をかけられない」 「結ばずに下ろした日も、おしゃれに見せたい」 「伸ばしかけの髪に動きがほしい」  そんな方におすすめなのが、 レイヤーカットとパーマの組み合わせ✂️  顔まわりから毛先にかけて デジパでやわらかな動きをつけると、 シンプルな",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-06T04:30:02+0000",
+      "permalink": "https://www.instagram.com/p/DgmAA48E-4k/",
+      "like_count": 4,
+      "comments_count": 1,
+      "metrics": {
+        "views": 171,
+        "reach": 129,
+        "total_interactions": 6,
+        "saved": 1,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "17994856880867606",
+      "caption": "美容室で喋る？本を読む？  #ある女性の物語  #あるある",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "timestamp": "2026-12-05T23:58:50+0000",
+      "permalink": "https://www.instagram.com/reel/DglgzC9Txla/",
+      "like_count": 3,
+      "comments_count": 1,
+      "metrics": {
+        "views": 172,
+        "reach": 152,
+        "total_interactions": 4,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18034074014689120",
+      "caption": "朝の準備がちょっと楽しみになる🌿 やわらかパーマのタッセルボブ  「ボブにしたいけど、毎朝のセットが難しそう」 「髪を下ろすと、ぺたんと見えやすい」 「短くしても、やわらかい雰囲気でいたい」  そんな方におすすめの タッセルボブ×ニュアンスパーマです✂️  毛先にラインを残したボブに、 パーマでふんわりとした動きをプラ",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-04T13:30:01+0000",
+      "permalink": "https://www.instagram.com/p/Dgh0LiZE72I/",
+      "like_count": 6,
+      "comments_count": 1,
+      "metrics": {
+        "views": 229,
+        "reach": 305,
+        "total_interactions": 18,
+        "saved": 11,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18025078238730278",
+      "caption": "朝3分で、やわらかく決まる🌿 パーマ×タッセルボブ  「ボブにしたいけど、朝のセットが大変そう」 「髪がぺたんとして、動きが出にくい」 「短くしても、やわらかい雰囲気がほしい」  そんな方におすすめなのが、 ニュアンスパーマを合わせたタッセルボブ✂️  毛先に程よいラインを残したボブに パーマでふんわりとした動きをプラ",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-04T12:30:01+0000",
+      "permalink": "https://www.instagram.com/p/DghtZiUExoj/",
+      "like_count": 8,
+      "comments_count": 1,
+      "metrics": {
+        "views": 194,
+        "reach": 328,
+        "total_interactions": 15,
+        "saved": 6,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "17928523083447402",
+      "caption": "今回はカラーの相談  #ある女性の物語  #あるある",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "timestamp": "2026-12-04T10:17:56+0000",
+      "permalink": "https://www.instagram.com/reel/DgheE-5zAmM/",
+      "like_count": 3,
+      "comments_count": 1,
+      "metrics": {
+        "views": 252,
+        "reach": 204,
+        "total_interactions": 4,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18157401565484811",
+      "caption": "朝のセットをラクにして、 ショートヘアをもっと楽しみませんか？🌿  ふんわり丸みのあるショートに、 やわらかなニュアンスパーマをプラス✂️  「ショートにしたいけど、セットが難しそう」 「トップがぺたんとしやすい」 「短くしても女性らしい雰囲気がほしい」  そんな方におすすめのショートパーマです☺️  パーマで毛流れを",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-11-26T09:30:01+0000",
+      "permalink": "https://www.instagram.com/p/DgMyXXJE9xs/",
+      "like_count": 16,
+      "comments_count": 1,
+      "metrics": {
+        "views": 429,
+        "reach": 1312,
+        "total_interactions": 93,
+        "saved": 76,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    }
+  ]
+}

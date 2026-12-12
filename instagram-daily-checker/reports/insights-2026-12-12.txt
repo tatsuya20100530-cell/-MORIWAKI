@@ -1,0 +1,13 @@
+myojin_moriwaki Instagramインサイト
+2026-12-12 19:46:20
+
+取得結果：success
+対象投稿：10件
+取得できた指標：reach, saved, shares, total_interactions, views
+
+反応上位投稿：
+1. 2026-12-08T09:00:02+0000 | FEED | reach=62 views=125 saved=1 shares=0 | https://www.instagram.com/p/Dgroec2E6Bd/
+2. 2026-12-06T11:00:02+0000 | FEED | reach=105 views=127 saved=3 shares=0 | https://www.instagram.com/p/DgmsqI0E1gp/
+3. 2026-12-08T11:30:01+0000 | FEED | reach=58 views=118 saved=0 shares=0 | https://www.instagram.com/p/Dgr5pKUE3xW/
+4. 2026-11-26T09:30:01+0000 | FEED | reach=1416 views=462 saved=78 shares=0 | https://www.instagram.com/p/DgMyXXJE9xs/
+5. 2026-12-04T13:30:01+0000 | FEED | reach=369 views=251 saved=12 shares=0 | https://www.instagram.com/p/Dgh0LiZE72I/

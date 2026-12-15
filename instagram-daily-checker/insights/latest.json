@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "checked_at": "2026-12-14 18:12:20",
+  "date": "2026-12-16",
+  "checked_at": "2026-12-16 00:08:45",
   "account": "myojin_moriwaki",
   "result": "success",
   "media_error": null,
@@ -20,13 +20,13 @@
       "media_product_type": "FEED",
       "timestamp": "2026-12-13T09:30:02+0000",
       "permalink": "https://www.instagram.com/p/Dg4j50Vk6dz/",
-      "like_count": 4,
+      "like_count": 8,
       "comments_count": 1,
       "metrics": {
-        "views": 83,
-        "reach": 75,
-        "total_interactions": 8,
-        "saved": 3,
+        "views": 131,
+        "reach": 143,
+        "total_interactions": 13,
+        "saved": 4,
         "shares": 0
       },
       "unavailable_metrics": []
@@ -38,12 +38,12 @@
       "media_product_type": "FEED",
       "timestamp": "2026-12-13T03:30:01+0000",
       "permalink": "https://www.instagram.com/p/Dg36qvIk5rv/",
-      "like_count": 5,
+      "like_count": 6,
       "comments_count": 1,
       "metrics": {
-        "views": 108,
-        "reach": 98,
-        "total_interactions": 9,
+        "views": 135,
+        "reach": 144,
+        "total_interactions": 10,
         "saved": 3,
         "shares": 0
       },
@@ -59,8 +59,8 @@
       "like_count": 1,
       "comments_count": 0,
       "metrics": {
-        "views": 244,
-        "reach": 211,
+        "views": 249,
+        "reach": 219,
         "total_interactions": 1,
         "saved": 0,
         "shares": 0
@@ -74,12 +74,12 @@
       "media_product_type": "FEED",
       "timestamp": "2026-12-08T11:30:01+0000",
       "permalink": "https://www.instagram.com/p/Dgr5pKUE3xW/",
-      "like_count": 4,
+      "like_count": 5,
       "comments_count": 1,
       "metrics": {
-        "views": 137,
-        "reach": 74,
-        "total_interactions": 6,
+        "views": 141,
+        "reach": 77,
+        "total_interactions": 7,
         "saved": 1,
         "shares": 0
       },
@@ -92,12 +92,12 @@
       "media_product_type": "FEED",
       "timestamp": "2026-12-08T09:00:02+0000",
       "permalink": "https://www.instagram.com/p/Dgroec2E6Bd/",
-      "like_count": 5,
+      "like_count": 6,
       "comments_count": 1,
       "metrics": {
-        "views": 137,
-        "reach": 74,
-        "total_interactions": 7,
+        "views": 141,
+        "reach": 77,
+        "total_interactions": 8,
         "saved": 1,
         "shares": 0
       },
@@ -113,8 +113,8 @@
       "like_count": 2,
       "comments_count": 1,
       "metrics": {
-        "views": 179,
-        "reach": 154,
+        "views": 180,
+        "reach": 158,
         "total_interactions": 3,
         "saved": 0,
         "shares": 0
@@ -128,13 +128,13 @@
       "media_product_type": "FEED",
       "timestamp": "2026-12-06T11:00:02+0000",
       "permalink": "https://www.instagram.com/p/DgmsqI0E1gp/",
-      "like_count": 5,
+      "like_count": 7,
       "comments_count": 1,
       "metrics": {
-        "views": 138,
-        "reach": 124,
-        "total_interactions": 9,
-        "saved": 3,
+        "views": 152,
+        "reach": 135,
+        "total_interactions": 12,
+        "saved": 4,
         "shares": 0
       },
       "unavailable_metrics": []
@@ -146,12 +146,12 @@
       "media_product_type": "FEED",
       "timestamp": "2026-12-06T04:30:02+0000",
       "permalink": "https://www.instagram.com/p/DgmAA48E-4k/",
-      "like_count": 4,
+      "like_count": 5,
       "comments_count": 1,
       "metrics": {
-        "views": 191,
-        "reach": 168,
-        "total_interactions": 6,
+        "views": 202,
+        "reach": 183,
+        "total_interactions": 7,
         "saved": 1,
         "shares": 0
       },
@@ -167,8 +167,8 @@
       "like_count": 3,
       "comments_count": 1,
       "metrics": {
-        "views": 191,
-        "reach": 168,
+        "views": 193,
+        "reach": 173,
         "total_interactions": 4,
         "saved": 0,
         "shares": 0
@@ -182,13 +182,13 @@
       "media_product_type": "FEED",
       "timestamp": "2026-12-04T13:30:01+0000",
       "permalink": "https://www.instagram.com/p/Dgh0LiZE72I/",
-      "like_count": 7,
+      "like_count": 8,
       "comments_count": 1,
       "metrics": {
-        "views": 267,
-        "reach": 436,
-        "total_interactions": 20,
-        "saved": 12,
+        "views": 281,
+        "reach": 489,
+        "total_interactions": 23,
+        "saved": 14,
         "shares": 0
       },
       "unavailable_metrics": []

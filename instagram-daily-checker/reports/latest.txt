@@ -1,5 +1,5 @@
 MORIWAKI Instagram 日次チェック
-2026-12-16 00:38:57
+2026-12-16 18:20:44
 
 取得成功：12 / 20
 比較基準：2026-12-15 の保存記録なし
@@ -7,8 +7,8 @@ MORIWAKI Instagram 日次チェック
 店舗         スタッフ         Instagram                       投稿数        投稿前日比      フォロワー       フォロワー前日比
 交野店        kuroki       kuro_rina                         -         算出不可          -           算出不可 ⚪
 交野店        kurogi       oo_o___co_c                       -         算出不可          -           算出不可 ⚪
-宮之阪店       myojin       myojin_moriwaki                 503         算出不可        584           算出不可 🟢
-宮之阪店       uga          serika_hair                      17         算出不可         97           算出不可 🔴
+宮之阪店       myojin       myojin_moriwaki                 503         算出不可        586           算出不可 🟢
+宮之阪店       uga          serika_hair                      17         算出不可         98           算出不可 🔴
 宮之阪店       ueno         by.puiko                          -         算出不可          -           算出不可 ⚪
 宮之阪店       morimoto     kaz5_129                          -         算出不可          -           算出不可 ⚪
 宮之阪店       yamakawa     u.ne.assistant                    -         算出不可          -           算出不可 ⚪
@@ -16,11 +16,11 @@ MORIWAKI Instagram 日次チェック
 凪店         moritani     mayumi.m                          -         算出不可          -           算出不可 ⚪
 凪店         joyama       ayumi__ulf                        -         算出不可          -           算出不可 ⚪
 東寝屋川店      yamamoto     kumi.yamamoto_                   56         算出不可         39           算出不可 🟢
-東寝屋川店      maesawa      moriwaki34maesawa                60         算出不可         76           算出不可 🟢
+東寝屋川店      maesawa      moriwaki34maesawa                60         算出不可         76           算出不可 🟡
 藤が尾店       moriwaki     mokoko_0227                      42         算出不可        558           算出不可 🔴
 藤が尾店       nishiguchi   yudai_nishiguchi                 60         算出不可        347           算出不可 🔴
 藤が尾店       masaoka      eri_msok                        126         算出不可        243           算出不可 🔴
-藤が尾店       nagashima    n_itta_22                        56         算出不可         99           算出不可 🟢
+藤が尾店       nagashima    n_itta_22                        57         算出不可         99           算出不可 🟢
 河内磐船店      taira        ta.i.ra0417_iwafune              20         算出不可         60           算出不可 🔴
 河内磐船店      oka          yu_chan1992                       -         算出不可          -           算出不可 ⚪
 河内磐船店      yamade       iwafune_yamadeayumi              21         算出不可        119           算出不可 🔴

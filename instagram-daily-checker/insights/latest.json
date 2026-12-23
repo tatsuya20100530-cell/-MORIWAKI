@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "checked_at": "2026-12-22 11:26:40",
+  "date": "2026-12-23",
+  "checked_at": "2026-12-23 09:48:31",
   "account": "myojin_moriwaki",
   "result": "success",
   "media_error": null,
@@ -14,19 +14,37 @@
   ],
   "media": [
     {
+      "id": "18137858527683847",
+      "caption": "朝の準備がラクになる ふんわり動く【レイヤーミディアム×パーマ】  「朝は自分の髪に時間をかけられない」 「髪を下ろすと、いつも同じ印象になる」 「結んだ日も、顔まわりをおしゃれに見せたい」  そんな方におすすめなのが、 やわらかなニュアンスパーマを合わせた レイヤーミディアム。  顔まわりにふわっと動きがあるから、 ",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "timestamp": "2026-12-22T02:30:06+0000",
+      "permalink": "https://www.instagram.com/reel/DhO-_JjTzQ_/",
+      "like_count": 3,
+      "comments_count": 1,
+      "metrics": {
+        "views": 67,
+        "reach": 52,
+        "total_interactions": 4,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
       "id": "18120217220271566",
       "caption": "朝の準備に、ちょっと余裕が生まれる 【パーマ×レイヤーミディアム】  「朝は自分の髪にかける時間がない」 「伸ばしているけど、いつも同じ髪型になる」 「結んだ日も、顔まわりをおしゃれに見せたい」  そんな方におすすめなのが、 やわらかな動きを楽しめる レイヤーミディアムのパーマです。  顔まわりから毛先まで、 ふんわり",
       "media_type": "CAROUSEL_ALBUM",
       "media_product_type": "FEED",
       "timestamp": "2026-12-22T01:30:01+0000",
       "permalink": "https://www.instagram.com/p/DhO4G_qEzHQ/",
-      "like_count": 0,
-      "comments_count": 0,
+      "like_count": 3,
+      "comments_count": 1,
       "metrics": {
-        "views": 13,
-        "reach": 5,
-        "total_interactions": 0,
-        "saved": 0,
+        "views": 99,
+        "reach": 44,
+        "total_interactions": 5,
+        "saved": 1,
         "shares": 0
       },
       "unavailable_metrics": []
@@ -38,12 +56,12 @@
       "media_product_type": "REELS",
       "timestamp": "2026-12-21T22:10:50+0000",
       "permalink": "https://www.instagram.com/reel/DhOhWqLzhFH/",
-      "like_count": 0,
-      "comments_count": 0,
+      "like_count": 1,
+      "comments_count": 1,
       "metrics": {
-        "views": 18,
-        "reach": 14,
-        "total_interactions": 0,
+        "views": 40,
+        "reach": 31,
+        "total_interactions": 2,
         "saved": 0,
         "shares": 0
       },
@@ -56,12 +74,12 @@
       "media_product_type": "FEED",
       "timestamp": "2026-12-20T08:00:02+0000",
       "permalink": "https://www.instagram.com/p/DhKbIHtE3C7/",
-      "like_count": 3,
+      "like_count": 4,
       "comments_count": 1,
       "metrics": {
-        "views": 133,
-        "reach": 58,
-        "total_interactions": 5,
+        "views": 143,
+        "reach": 64,
+        "total_interactions": 6,
         "saved": 1,
         "shares": 0
       },
@@ -74,12 +92,12 @@
       "media_product_type": "FEED",
       "timestamp": "2026-12-20T04:00:01+0000",
       "permalink": "https://www.instagram.com/p/DhJ_sdyE_Z4/",
-      "like_count": 3,
+      "like_count": 4,
       "comments_count": 1,
       "metrics": {
-        "views": 125,
-        "reach": 86,
-        "total_interactions": 5,
+        "views": 140,
+        "reach": 96,
+        "total_interactions": 6,
         "saved": 1,
         "shares": 0
       },
@@ -95,8 +113,8 @@
       "like_count": 1,
       "comments_count": 1,
       "metrics": {
-        "views": 106,
-        "reach": 100,
+        "views": 109,
+        "reach": 104,
         "total_interactions": 2,
         "saved": 0,
         "shares": 0
@@ -113,8 +131,8 @@
       "like_count": 10,
       "comments_count": 1,
       "metrics": {
-        "views": 351,
-        "reach": 889,
+        "views": 358,
+        "reach": 953,
         "total_interactions": 32,
         "saved": 21,
         "shares": 0
@@ -131,8 +149,8 @@
       "like_count": 9,
       "comments_count": 1,
       "metrics": {
-        "views": 264,
-        "reach": 601,
+        "views": 267,
+        "reach": 645,
         "total_interactions": 16,
         "saved": 6,
         "shares": 0
@@ -149,8 +167,8 @@
       "like_count": 1,
       "comments_count": 0,
       "metrics": {
-        "views": 266,
-        "reach": 245,
+        "views": 268,
+        "reach": 249,
         "total_interactions": 1,
         "saved": 0,
         "shares": 0
@@ -167,27 +185,9 @@
       "like_count": 5,
       "comments_count": 1,
       "metrics": {
-        "views": 164,
-        "reach": 93,
+        "views": 166,
+        "reach": 95,
         "total_interactions": 7,
-        "saved": 1,
-        "shares": 0
-      },
-      "unavailable_metrics": []
-    },
-    {
-      "id": "17868001731692099",
-      "caption": "朝5分で、ふんわり華やかに🌿 パーマ×バタフライレイヤー  「ロングヘアは好きだけど、毎朝のセットが大変」 「髪を下ろすと、なんだか重たく見える」 「顔まわりにやわらかい動きがほしい」  そんな方におすすめなのが、 バタフライレイヤーとパーマの組み合わせ✂️  顔まわりを包み込むようなレイヤーに、 デジパでやわらかな毛",
-      "media_type": "CAROUSEL_ALBUM",
-      "media_product_type": "FEED",
-      "timestamp": "2026-12-08T09:00:02+0000",
-      "permalink": "https://www.instagram.com/p/Dgroec2E6Bd/",
-      "like_count": 6,
-      "comments_count": 1,
-      "metrics": {
-        "views": 184,
-        "reach": 97,
-        "total_interactions": 8,
         "saved": 1,
         "shares": 0
       },

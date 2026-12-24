@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "checked_at": "2026-12-23 09:48:31",
+  "date": "2026-12-24",
+  "checked_at": "2026-12-24 09:54:30",
   "account": "myojin_moriwaki",
   "result": "success",
   "media_error": null,
@@ -23,8 +23,8 @@
       "like_count": 3,
       "comments_count": 1,
       "metrics": {
-        "views": 67,
-        "reach": 52,
+        "views": 77,
+        "reach": 61,
         "total_interactions": 4,
         "saved": 0,
         "shares": 0
@@ -41,8 +41,8 @@
       "like_count": 3,
       "comments_count": 1,
       "metrics": {
-        "views": 99,
-        "reach": 44,
+        "views": 122,
+        "reach": 53,
         "total_interactions": 5,
         "saved": 1,
         "shares": 0
@@ -59,8 +59,8 @@
       "like_count": 1,
       "comments_count": 1,
       "metrics": {
-        "views": 40,
-        "reach": 31,
+        "views": 47,
+        "reach": 38,
         "total_interactions": 2,
         "saved": 0,
         "shares": 0
@@ -77,10 +77,10 @@
       "like_count": 4,
       "comments_count": 1,
       "metrics": {
-        "views": 143,
-        "reach": 64,
-        "total_interactions": 6,
-        "saved": 1,
+        "views": 158,
+        "reach": 76,
+        "total_interactions": 7,
+        "saved": 2,
         "shares": 0
       },
       "unavailable_metrics": []
@@ -95,8 +95,8 @@
       "like_count": 4,
       "comments_count": 1,
       "metrics": {
-        "views": 140,
-        "reach": 96,
+        "views": 149,
+        "reach": 111,
         "total_interactions": 6,
         "saved": 1,
         "shares": 0
@@ -113,8 +113,8 @@
       "like_count": 1,
       "comments_count": 1,
       "metrics": {
-        "views": 109,
-        "reach": 104,
+        "views": 113,
+        "reach": 108,
         "total_interactions": 2,
         "saved": 0,
         "shares": 0
@@ -131,8 +131,8 @@
       "like_count": 10,
       "comments_count": 1,
       "metrics": {
-        "views": 358,
-        "reach": 953,
+        "views": 372,
+        "reach": 1023,
         "total_interactions": 32,
         "saved": 21,
         "shares": 0
@@ -149,8 +149,8 @@
       "like_count": 9,
       "comments_count": 1,
       "metrics": {
-        "views": 267,
-        "reach": 645,
+        "views": 272,
+        "reach": 696,
         "total_interactions": 16,
         "saved": 6,
         "shares": 0
@@ -167,8 +167,8 @@
       "like_count": 1,
       "comments_count": 0,
       "metrics": {
-        "views": 268,
-        "reach": 249,
+        "views": 271,
+        "reach": 253,
         "total_interactions": 1,
         "saved": 0,
         "shares": 0
@@ -185,8 +185,8 @@
       "like_count": 5,
       "comments_count": 1,
       "metrics": {
-        "views": 166,
-        "reach": 95,
+        "views": 169,
+        "reach": 98,
         "total_interactions": 7,
         "saved": 1,
         "shares": 0

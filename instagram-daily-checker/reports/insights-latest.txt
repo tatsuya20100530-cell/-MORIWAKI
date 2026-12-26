@@ -1,13 +1,13 @@
 myojin_moriwaki Instagramインサイト
-2026-12-25 09:50:43
+2026-12-26 09:38:39
 
 取得結果：success
 対象投稿：10件
 取得できた指標：reach, saved, shares, total_interactions, views
 
 反応上位投稿：
-1. 2026-12-24T11:00:01+0000 | FEED | reach=54 views=66 saved=6 shares=0 | https://www.instagram.com/p/DhVDALvmEYC/
-2. 2026-12-24T06:00:02+0000 | FEED | reach=33 views=80 saved=0 shares=0 | https://www.instagram.com/p/DhUgq1xGL2M/
-3. 2026-12-24T03:00:01+0000 | FEED | reach=35 views=79 saved=0 shares=0 | https://www.instagram.com/p/DhUL_znmFxk/
-4. 2026-12-20T08:00:02+0000 | FEED | reach=81 views=161 saved=2 shares=0 | https://www.instagram.com/p/DhKbIHtE3C7/
-5. 2026-12-22T01:30:01+0000 | FEED | reach=62 views=129 saved=1 shares=0 | https://www.instagram.com/p/DhO4G_qEzHQ/
+1. 2026-12-24T11:00:01+0000 | FEED | reach=159 views=126 saved=15 shares=0 | https://www.instagram.com/p/DhVDALvmEYC/
+2. 2026-12-24T06:00:02+0000 | FEED | reach=42 views=106 saved=0 shares=0 | https://www.instagram.com/p/DhUgq1xGL2M/
+3. 2026-12-24T03:00:01+0000 | FEED | reach=42 views=90 saved=0 shares=0 | https://www.instagram.com/p/DhUL_znmFxk/
+4. 2026-12-22T01:30:01+0000 | FEED | reach=75 views=131 saved=1 shares=0 | https://www.instagram.com/p/DhO4G_qEzHQ/
+5. 2026-12-25T12:55:37+0000 | REELS | reach=33 views=46 saved=0 shares=0 | https://www.instagram.com/reel/DhX02VLJd7_/

@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-26",
+  "checked_at": "2026-12-26 09:38:39",
+  "account": "myojin_moriwaki",
+  "result": "success",
+  "media_error": null,
+  "media_count": 10,
+  "available_metrics": [
+    "reach",
+    "saved",
+    "shares",
+    "total_interactions",
+    "views"
+  ],
+  "media": [
+    {
+      "id": "18117625493617283",
+      "caption": "Merry Xmas  #ある女性の物語  #あるある",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "timestamp": "2026-12-25T12:55:37+0000",
+      "permalink": "https://www.instagram.com/reel/DhX02VLJd7_/",
+      "like_count": 1,
+      "comments_count": 1,
+      "metrics": {
+        "views": 46,
+        "reach": 33,
+        "total_interactions": 2,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18153726193568522",
+      "caption": "忙しい朝も、ふんわり整う。 【ショートボブ×ニュアンスパーマ】  「短くしたいけど、朝のセットが心配」 「髪がぺたんとして、いつも同じ印象に」 「仕事や家事で忙しくても、おしゃれを楽しみたい」  そんな方におすすめしたいのが、 やわらかな動きをプラスしたショートボブパーマ。  パーマのふんわり感で、 正面からも横からも",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-24T11:00:01+0000",
+      "permalink": "https://www.instagram.com/p/DhVDALvmEYC/",
+      "like_count": 5,
+      "comments_count": 1,
+      "metrics": {
+        "views": 126,
+        "reach": 159,
+        "total_interactions": 21,
+        "saved": 15,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18017974007768959",
+      "caption": "朝の準備をもっとラクに。 ふんわりやわらかい【ショートボブ×パーマ】  「短くしたいけど、朝のセットが難しそう」 「髪がぺたんとして、ボリュームが出にくい」 「忙しくても、素敵なヘアスタイルで過ごしたい」  そんな方におすすめなのが、 やわらかな動きを楽しむショートボブパーマ。  パーマをプラスすることで、 ふんわりと",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-24T09:09:17+0000",
+      "permalink": "https://www.instagram.com/p/DhU2N93GNOF/",
+      "like_count": 2,
+      "comments_count": 1,
+      "metrics": {
+        "views": 148,
+        "reach": 83,
+        "total_interactions": 4,
+        "saved": 1,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18110285012456028",
+      "caption": "#ある女性の物語  #あるある",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "timestamp": "2026-12-24T09:00:06+0000",
+      "permalink": "https://www.instagram.com/reel/DhU1PWVT_wG/",
+      "like_count": 0,
+      "comments_count": 0,
+      "metrics": {
+        "views": 160,
+        "reach": 140,
+        "total_interactions": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "17896749564452970",
+      "caption": "朝のセットをもっとラクに。 やわらかく揺れる【バタフライレイヤー×パーマ】  「ロングヘアを楽しみたいけど、朝のセットに時間がかかる」 「結ぶことが多くて、いつも同じ雰囲気になる」 「長さは変えずに、少し印象を変えたい」  そんな方におすすめなのが、 バタフライレイヤーに ニュアンスパーマを合わせたスタイル。  顔まわ",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-24T06:00:02+0000",
+      "permalink": "https://www.instagram.com/p/DhUgq1xGL2M/",
+      "like_count": 4,
+      "comments_count": 1,
+      "metrics": {
+        "views": 106,
+        "reach": 42,
+        "total_interactions": 5,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18115486403291575",
+      "caption": "朝の準備に、やわらかな余裕を。  【パーマ×バタフライレイヤー】  「ロングヘアを楽しみたいけど、朝のセットが大変」 「いつもひとつ結びで、同じ印象になりがち」 「長さは変えずに、雰囲気を変えたい」  そんな方におすすめなのが、 パーマを合わせたバタフライレイヤー。  顔まわりから毛先まで、 ふんわり揺れるパーマの動き",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-24T03:00:01+0000",
+      "permalink": "https://www.instagram.com/p/DhUL_znmFxk/",
+      "like_count": 3,
+      "comments_count": 1,
+      "metrics": {
+        "views": 90,
+        "reach": 42,
+        "total_interactions": 4,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18023714228966978",
+      "caption": "#ある女性の物語  #あるある",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "timestamp": "2026-12-24T02:00:35+0000",
+      "permalink": "https://www.instagram.com/reel/DhUFNzvTcQl/",
+      "like_count": 3,
+      "comments_count": 1,
+      "metrics": {
+        "views": 114,
+        "reach": 91,
+        "total_interactions": 4,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18137858527683847",
+      "caption": "朝の準備がラクになる ふんわり動く【レイヤーミディアム×パーマ】  「朝は自分の髪に時間をかけられない」 「髪を下ろすと、いつも同じ印象になる」 「結んだ日も、顔まわりをおしゃれに見せたい」  そんな方におすすめなのが、 やわらかなニュアンスパーマを合わせた レイヤーミディアム。  顔まわりにふわっと動きがあるから、 ",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "timestamp": "2026-12-22T02:30:06+0000",
+      "permalink": "https://www.instagram.com/reel/DhO-_JjTzQ_/",
+      "like_count": 3,
+      "comments_count": 1,
+      "metrics": {
+        "views": 90,
+        "reach": 74,
+        "total_interactions": 4,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18120217220271566",
+      "caption": "朝の準備に、ちょっと余裕が生まれる 【パーマ×レイヤーミディアム】  「朝は自分の髪にかける時間がない」 「伸ばしているけど、いつも同じ髪型になる」 「結んだ日も、顔まわりをおしゃれに見せたい」  そんな方におすすめなのが、 やわらかな動きを楽しめる レイヤーミディアムのパーマです。  顔まわりから毛先まで、 ふんわり",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "timestamp": "2026-12-22T01:30:01+0000",
+      "permalink": "https://www.instagram.com/p/DhO4G_qEzHQ/",
+      "like_count": 3,
+      "comments_count": 1,
+      "metrics": {
+        "views": 131,
+        "reach": 75,
+        "total_interactions": 5,
+        "saved": 1,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    },
+    {
+      "id": "18131151454904712",
+      "caption": "#ある女性の物語  #あるある",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "timestamp": "2026-12-21T22:10:50+0000",
+      "permalink": "https://www.instagram.com/reel/DhOhWqLzhFH/",
+      "like_count": 1,
+      "comments_count": 1,
+      "metrics": {
+        "views": 52,
+        "reach": 44,
+        "total_interactions": 2,
+        "saved": 0,
+        "shares": 0
+      },
+      "unavailable_metrics": []
+    }
+  ]
+}

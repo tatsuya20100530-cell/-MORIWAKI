@@ -1,5 +1,5 @@
 MORIWAKI Instagram 日次チェック
-2026-12-30 10:52:07
+2026-12-30 11:09:07
 
 取得成功：12 / 20
 比較基準：2026-12-29
@@ -16,7 +16,7 @@ MORIWAKI Instagram 日次チェック
 凪店         moritani     mayumi.m                          -         算出不可          -           算出不可 ⚪
 凪店         joyama       ayumi__ulf                        -         算出不可          -           算出不可 ⚪
 東寝屋川店      yamamoto     kumi.yamamoto_                   63           +0         38             +0 🟡
-東寝屋川店      maesawa      moriwaki34maesawa                67           +0         77             +0 🟢
+東寝屋川店      maesawa      moriwaki34maesawa                67           +0         78             +1 🟢
 藤が尾店       moriwaki     mokoko_0227                      42           +0        560             +0 🔴
 藤が尾店       nishiguchi   yudai_nishiguchi                 60           +0        348             +0 🔴
 藤が尾店       masaoka      eri_msok                        126           +0        243             -1 🔴

@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "checked_at": "2027-01-01 10:42:38",
+  "date": "2027-01-02",
+  "checked_at": "2027-01-02 10:43:57",
   "account": "myojin_moriwaki",
   "result": "success",
   "media_error": null,
@@ -23,8 +23,8 @@
       "like_count": 1,
       "comments_count": 1,
       "metrics": {
-        "views": 100,
-        "reach": 82,
+        "views": 106,
+        "reach": 87,
         "total_interactions": 2,
         "saved": 0,
         "shares": 0
@@ -38,13 +38,13 @@
       "media_product_type": "FEED",
       "timestamp": "2026-12-24T11:00:01+0000",
       "permalink": "https://www.instagram.com/p/DhVDALvmEYC/",
-      "like_count": 10,
+      "like_count": 11,
       "comments_count": 1,
       "metrics": {
-        "views": 300,
-        "reach": 662,
-        "total_interactions": 73,
-        "saved": 62,
+        "views": 325,
+        "reach": 700,
+        "total_interactions": 80,
+        "saved": 68,
         "shares": 0
       },
       "unavailable_metrics": []
@@ -59,10 +59,10 @@
       "like_count": 4,
       "comments_count": 1,
       "metrics": {
-        "views": 226,
-        "reach": 188,
-        "total_interactions": 7,
-        "saved": 2,
+        "views": 245,
+        "reach": 199,
+        "total_interactions": 8,
+        "saved": 3,
         "shares": 0
       },
       "unavailable_metrics": []
@@ -74,12 +74,12 @@
       "media_product_type": "REELS",
       "timestamp": "2026-12-24T09:00:06+0000",
       "permalink": "https://www.instagram.com/reel/DhU1PWVT_wG/",
-      "like_count": 0,
+      "like_count": 1,
       "comments_count": 0,
       "metrics": {
-        "views": 189,
-        "reach": 174,
-        "total_interactions": 0,
+        "views": 196,
+        "reach": 180,
+        "total_interactions": 1,
         "saved": 0,
         "shares": 0
       },
@@ -95,8 +95,8 @@
       "like_count": 4,
       "comments_count": 1,
       "metrics": {
-        "views": 157,
-        "reach": 72,
+        "views": 165,
+        "reach": 75,
         "total_interactions": 5,
         "saved": 0,
         "shares": 0
@@ -113,8 +113,8 @@
       "like_count": 4,
       "comments_count": 1,
       "metrics": {
-        "views": 140,
-        "reach": 67,
+        "views": 148,
+        "reach": 70,
         "total_interactions": 5,
         "saved": 0,
         "shares": 0
@@ -131,8 +131,8 @@
       "like_count": 3,
       "comments_count": 1,
       "metrics": {
-        "views": 129,
-        "reach": 107,
+        "views": 135,
+        "reach": 110,
         "total_interactions": 4,
         "saved": 0,
         "shares": 0
@@ -149,8 +149,8 @@
       "like_count": 4,
       "comments_count": 1,
       "metrics": {
-        "views": 105,
-        "reach": 90,
+        "views": 117,
+        "reach": 96,
         "total_interactions": 6,
         "saved": 1,
         "shares": 0
@@ -167,8 +167,8 @@
       "like_count": 4,
       "comments_count": 1,
       "metrics": {
-        "views": 161,
-        "reach": 203,
+        "views": 174,
+        "reach": 215,
         "total_interactions": 8,
         "saved": 2,
         "shares": 1
@@ -185,8 +185,8 @@
       "like_count": 1,
       "comments_count": 1,
       "metrics": {
-        "views": 71,
-        "reach": 57,
+        "views": 78,
+        "reach": 60,
         "total_interactions": 2,
         "saved": 0,
         "shares": 0
